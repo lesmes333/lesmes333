@@ -191,12 +191,11 @@ Descubre quién no te sigue en Instagram y quién te ha dejado de seguir. Un sol
 
 <picture>
 <source media="(max-width: 600px)" srcset="./assets/certificaciones-movil.svg"/>
-<img src="./assets/certificaciones.svg" width="100%" alt="Certificaciones en curso: HTB CWES de Hack The Box, eJPTv2 de INE Security y Associate Cloud Engineer de Google Cloud"/>
+<img src="./assets/certificaciones.svg" width="100%" alt="Certificaciones en curso: HTB CWES de Hack The Box y eJPTv2 de INE Security"/>
 </picture>
 
 1. **HTB CWES** (Certified Web Exploitation Specialist), de Hack The Box. Encontrar y explotar fallos en aplicaciones web y API, y documentarlos en un informe profesional.
 2. **eJPTv2** (Junior Penetration Tester), de INE Security. Pentesting práctico de redes, sistemas y web, de la enumeración a la postexplotación.
-3. **Associate Cloud Engineer**, de Google Cloud. Desplegar, operar y proteger entornos en la nube.
 
 Además, sigo profundizando en **KQL** y Microsoft Sentinel, ingeniería de detección, análisis de malware y seguridad en **IA**.
 
